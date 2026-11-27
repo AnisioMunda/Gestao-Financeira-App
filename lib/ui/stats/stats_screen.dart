@@ -101,6 +101,10 @@ class _StatsScreenState extends State<StatsScreen> {
           return (m, stats.capitalTotal(until: DateTime(m.year, m.month + 1)));
         }(),
     ];
+    // Começa no primeiro mês com capital, para não mostrar meses vazios.
+    while (capitalPoints.length > 2 && capitalPoints.first.$2 == 0) {
+      capitalPoints.removeAt(0);
+    }
 
     final expenseGroups = store.groups.where((g) => g.kind == GroupKind.expense).toList();
 
@@ -221,7 +225,7 @@ class _StatsScreenState extends State<StatsScreen> {
                   ),
               ],
             ),
-          const SectionTitle('Evolução do património (12 meses)'),
+          const SectionTitle('Evolução do património'),
           Padding(padding: const EdgeInsets.fromLTRB(8, 0, 16, 0), child: CapitalLineChart(points: capitalPoints, money: money)),
         ],
       ]),

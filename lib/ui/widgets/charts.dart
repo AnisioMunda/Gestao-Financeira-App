@@ -151,7 +151,7 @@ class MonthlyBarsChart extends StatelessWidget {
             leftTitles: AxisTitles(
               sideTitles: SideTitles(
                 showTitles: true,
-                reservedSize: 44,
+                reservedSize: 60,
                 interval: top / 4,
                 getTitlesWidget: (v, meta) => v == meta.max
                     ? const SizedBox.shrink()
@@ -244,7 +244,7 @@ class CapitalLineChart extends StatelessWidget {
           leftTitles: AxisTitles(
             sideTitles: SideTitles(
               showTitles: true,
-              reservedSize: 44,
+              reservedSize: 60,
               interval: (maxY - minY) / 4,
               getTitlesWidget: (v, meta) => v == meta.max || v == meta.min
                   ? const SizedBox.shrink()
