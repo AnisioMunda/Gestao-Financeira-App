@@ -43,7 +43,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         child: ListView(padding: const EdgeInsets.all(20), children: [
           Icon(Icons.account_balance_wallet, size: 56, color: t.colorScheme.primary),
           const SizedBox(height: 12),
-          Text('Bem-vindo à sua Gestão Financeira', style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
+          Text('Bem-vindo ao Kumbu', style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
           const SizedBox(height: 8),
           Text(
             'Os seus dados ficam guardados apenas neste telefone — não é preciso conta nem login. '

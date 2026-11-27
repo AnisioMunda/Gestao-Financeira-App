@@ -24,11 +24,11 @@ class BackupService {
     final data = await store.exportAll();
     final dir = await getTemporaryDirectory();
     final stamp = DateFormat('yyyyMMdd_HHmm').format(DateTime.now());
-    final file = File(p.join(dir.path, 'gest_financ_backup_$stamp.json'));
+    final file = File(p.join(dir.path, 'kumbu_backup_$stamp.json'));
     await file.writeAsString(const JsonEncoder.withIndent(' ').convert(data));
     await SharePlus.instance.share(ShareParams(
       files: [XFile(file.path, mimeType: 'application/json')],
-      subject: 'Backup Gestão Financeira',
+      subject: 'Backup Kumbu',
       sharePositionOrigin: origin,
     ));
   }

@@ -24,7 +24,7 @@ void main() {
     });
 
     await tester.pumpWidget(ChangeNotifierProvider.value(value: store, child: const GestFinancApp()));
-    expect(find.text('Bem-vindo à sua Gestão Financeira'), findsOneWidget);
+    expect(find.text('Bem-vindo ao Kumbu'), findsOneWidget);
 
     // Começar com os 4 grupos pré-seleccionados.
     final start = find.textContaining('Começar com');

@@ -14,7 +14,7 @@ class GestFinancApp extends StatelessWidget {
     final store = context.watch<FinanceStore>();
     const seed = Color(0xFF00796B);
     return MaterialApp(
-      title: 'Gestão Financeira',
+      title: 'Kumbu',
       debugShowCheckedModeBanner: false,
       locale: const Locale('pt', 'PT'),
       supportedLocales: const [Locale('pt', 'PT'), Locale('pt', 'BR'), Locale('en')],

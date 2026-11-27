@@ -161,7 +161,7 @@ class FinanceRepository {
   /// se o ficheiro for inválido nada é alterado.
   Future<void> importAll(Map<String, Object?> data) async {
     if (data['format'] != backupFormat) {
-      throw const FormatException('Este ficheiro não é um backup do Gestão Financeira.');
+      throw const FormatException('Este ficheiro não é um backup do Kumbu.');
     }
     List<Map<String, Object?>> rows(String key) =>
         ((data[key] as List?) ?? const []).map((r) => Map<String, Object?>.from(r as Map)).toList();

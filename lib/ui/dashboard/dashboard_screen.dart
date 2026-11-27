@@ -44,7 +44,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Gestão Financeira'),
+        title: const Text('Kumbu'),
         actions: [
           IconButton(
             tooltip: 'Configurações',

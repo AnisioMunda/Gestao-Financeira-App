@@ -1,4 +1,4 @@
-package com.example.gest_financ
+package com.anisoft.financ
 
 import io.flutter.embedding.android.FlutterActivity
 

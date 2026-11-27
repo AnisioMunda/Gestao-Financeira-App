@@ -1,4 +1,6 @@
-# Gestão Financeira
+# Kumbu — Gestão de Suas Finanças
+
+Identificador: `com.anisoft.financ`
 
 Aplicativo Flutter de gestão financeira pessoal, **offline e sem login**. Os dados
 ficam guardados apenas no telefone do utilizador (SQLite). Se o utilizador apagar a
