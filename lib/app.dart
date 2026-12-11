@@ -5,9 +5,13 @@ import 'package:provider/provider.dart';
 import 'state/finance_store.dart';
 import 'ui/home_shell.dart';
 import 'ui/onboarding/onboarding_screen.dart';
+import 'ui/splash/splash_screen.dart';
 
 class GestFinancApp extends StatelessWidget {
-  const GestFinancApp({super.key});
+  const GestFinancApp({super.key, this.showSplash = true});
+
+  /// Abertura animada com o logotipo (desligada nos testes).
+  final bool showSplash;
 
   @override
   Widget build(BuildContext context) {
@@ -30,11 +34,14 @@ class GestFinancApp extends StatelessWidget {
       },
       theme: ThemeData(colorSchemeSeed: seed, useMaterial3: true),
       darkTheme: ThemeData(colorSchemeSeed: seed, brightness: Brightness.dark, useMaterial3: true),
-      home: !store.loaded
-          ? const Scaffold(body: Center(child: CircularProgressIndicator()))
-          : store.settings.onboarded
-              ? const HomeShell()
-              : const OnboardingScreen(),
+      home: SplashGate(
+        enabled: showSplash,
+        child: !store.loaded
+            ? const Scaffold(body: Center(child: CircularProgressIndicator()))
+            : store.settings.onboarded
+                ? const HomeShell()
+                : const OnboardingScreen(),
+      ),
     );
   }
 }

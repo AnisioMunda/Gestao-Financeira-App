@@ -23,7 +23,7 @@ void main() {
       await store.load();
     });
 
-    await tester.pumpWidget(ChangeNotifierProvider.value(value: store, child: const GestFinancApp()));
+    await tester.pumpWidget(ChangeNotifierProvider.value(value: store, child: const GestFinancApp(showSplash: false)));
     expect(find.text('Bem-vindo ao Kumbu'), findsOneWidget);
 
     // Começar com os 4 grupos pré-seleccionados.

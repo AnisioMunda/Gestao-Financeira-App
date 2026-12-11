@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240"><defs><linearGradient id="kg" x1="0" y1="0" x2="0.35" y2="1" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#00B08A"/><stop offset="1" stop-color="#004D40"/></linearGradient></defs><g transform="scale(0.234375)"><rect width="1024" height="1024" rx="230" fill="url(#kg)"/><g fill="none" stroke-linecap="round" stroke-width="104">
+<path d="M360 300V724" stroke="#FFFFFF"/><path d="M450 585L670 724" stroke="#FFFFFF"/>
+<path d="M372 600L632 362" stroke="#F5B701"/></g>
+<path d="M701 299L662 508L489 319Z" fill="#F5B701"/></g><g transform="translate(300 18) scale(0.85)"><g fill="none" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" stroke="#0B3D35">
+<path d="M14 40V200"/><path d="M50 146L86 200"/>
+<path d="M132 100V164A36 36 0 0 0 204 164V100M204 100V200"/>
+<path d="M256 100V200M256 136A32 32 0 0 1 320 136V200M320 136A32 32 0 0 1 384 136V200"/>
+<path d="M436 40V200"/><circle cx="476" cy="160" r="40"/>
+<path d="M568 100V164A36 36 0 0 0 640 164V100M640 100V200"/></g>
+<path d="M24 170L84 112" fill="none" stroke="#E0A800" stroke-width="28" stroke-linecap="round"/></g></svg>

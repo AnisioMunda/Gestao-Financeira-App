@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Verde-escuro da marca Kumbu (igual ao ecrã de abertura em Flutter). -->
+    <color name="splash_bg">#0B2E29</color>
+</resources>

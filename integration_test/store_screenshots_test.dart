@@ -40,7 +40,7 @@ void main() {
     final store = FinanceStore(await FinanceRepository.open(path: dbPath));
     await store.load();
 
-    await tester.pumpWidget(ChangeNotifierProvider.value(value: store, child: const GestFinancApp()));
+    await tester.pumpWidget(ChangeNotifierProvider.value(value: store, child: const GestFinancApp(showSplash: false)));
     await shot(tester, '01_boas_vindas');
 
     // Dados de demonstração, como se o utilizador já usasse o app há meses.

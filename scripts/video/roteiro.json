@@ -1,0 +1,16 @@
+[
+  {"kind": "card", "a": 70, "b": 70, "title": "As suas finanças, organizadas à sua maneira.", "sub": "Gestão financeira pessoal · offline · sem login"},
+  {"kind": "app", "a": 53.7, "b": 58.2, "eyebrow": "1 · Primeiro arranque", "title": "Comece em segundos", "sub": "Escolha a moeda e os grupos-modelo, ou comece do zero. Sem conta e sem login."},
+  {"kind": "app", "a": 65.0, "b": 72.1, "eyebrow": "2 · Início", "title": "O mês num relance", "sub": "Saldo do mês, receitas, despesas e património total, com alertas e orçamentos."},
+  {"kind": "app", "a": 72.3, "b": 77.9, "eyebrow": "3 · Estatísticas", "title": "Conclusões automáticas", "sub": "Onde gasta mais, variação face ao período anterior, taxa de poupança e maior despesa."},
+  {"kind": "app", "a": 77.95, "b": 83.2, "eyebrow": "3 · Estatísticas", "title": "Gastos por grupo e por tipo", "sub": "Barras ordenadas para ver logo para onde vai o dinheiro."},
+  {"kind": "app", "a": 83.25, "b": 88.3, "eyebrow": "3 · Estatísticas", "title": "Evolução mês a mês", "sub": "Receitas e despesas lado a lado. Período à escolha: mês, 3 ou 6 meses, ano ou intervalo."},
+  {"kind": "app", "a": 88.35, "b": 94.2, "eyebrow": "4 · Capital", "title": "O seu património por fonte", "sub": "Banco, acções, poupança e dinheiro vivo, com a evolução em 12 meses."},
+  {"kind": "app", "a": 94.3, "b": 100.2, "eyebrow": "5 · Grupos", "title": "Organizado à sua maneira", "sub": "Crie grupos e tipos com nome, ícone, cor e orçamento mensal."},
+  {"kind": "app", "a": 100.25, "b": 106.0, "eyebrow": "5 · Grupos", "title": "Cada grupo em detalhe", "sub": "Total do mês, orçamento disponível, tipos e últimos registos."},
+  {"kind": "app", "a": 109.3, "b": 125.0, "eyebrow": "6 · Registar", "title": "Um registo em segundos", "sub": "Escolha o grupo, escreva o valor, o tipo e uma descrição. Pronto."},
+  {"kind": "app", "a": 130.7, "b": 136.5, "eyebrow": "6 · Registar", "title": "Todos os registos", "sub": "Pesquisa e filtros por mês e grupo. Deslize para apagar, com opção de desfazer."},
+  {"kind": "app", "a": 136.8, "b": 142.2, "eyebrow": "7 · Personalizar", "title": "Tema claro ou escuro", "sub": "Configure a moeda, a posição do símbolo e as casas decimais."},
+  {"kind": "app", "a": 149.1, "b": 153.6, "eyebrow": "8 · Privacidade", "title": "Os seus dados ficam no seu telefone", "sub": "Tudo funciona offline. Exporte e importe um backup quando quiser."},
+  {"kind": "card", "a": 153.6, "b": 153.6, "title": "Kumbu — Gestão de Suas Finanças", "sub": "Para iOS e Android"}
+]
